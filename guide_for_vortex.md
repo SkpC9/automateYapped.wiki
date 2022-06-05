@@ -38,7 +38,7 @@ Seamless coop can be used solely for seperate save files. If combined with Vorte
 
 * You have to move the contents inside ModEngine-2.0.0-preview3-win64 folder out to make it look like this(Otherwise files will be deployed to a wrong location)
 
-  ![image info](./guide_for_vortex_imgs\modengine2_movecontents.png)
+  ![image info](./guide_for_vortex_imgs/modengine2_movecontents.png)
 
 * Then you can delete the ModEngine-2.0.0-preview3-win64 folder since it's now empty
 
