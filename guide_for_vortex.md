@@ -2,7 +2,7 @@
 
 Some instructions copied from [this guide](https://www.nexusmods.com/eldenring/articles/94) by [MintedTea](https://www.nexusmods.com/eldenring/users/6027474) and [TheFairHairedBoy](https://www.nexusmods.com/eldenring/users/5419550)
 
-Seamless coop can be used solely for seperate save files. If combined with Vortex, users can easily switch between modded game and base game for online stuff. Vortex is also a powerful tool to manage mod file conflicts
+Seamless Co-op can be used solely for seperate save files. If combined with Vortex, users can easily switch between modded game and base game for online stuff. Vortex is also a powerful tool to manage mod file conflicts
 
 * Make sure that you have a clean install of Elden Ring. As in, absolutely NO MODS installed. Completely re-download the game if you have to. If you aren't willing to make sure of this, I am not responsible for this method not working.
 
@@ -22,17 +22,17 @@ Seamless coop can be used solely for seperate save files. If combined with Vorte
 
 * You can set Vortex download and mod path in the Settings tab if needed
 
-* Download Elden Mod Loader from Nexus. You can find it [here](https://www.nexusmods.com/eldenring/mods/117). Mod Loader is used for seamless coop mod.
+* Download Elden Mod Loader from Nexus. You can find it [here](https://www.nexusmods.com/eldenring/mods/117). Elden Mod Loader is used for Seamless Co-op mod.
 
-* In Vortex's Mods tab, click install from file, and choose the downloaded Mod Loader zip and install.
+* In Vortex's Mods tab, click install from file, and choose the downloaded Elden  Mod Loader zip and install.
 
   ![image info](./guide_for_vortex_imgs/install_modloader.png)
 
-* After installation, it should be automatically enabled. then donload ModEngine2 zip from [here](https://github.com/soulsmods/ModEngine2/releases)
+* After installation, it should be automatically enabled. then download ModEngine2 zip from [here](https://github.com/soulsmods/ModEngine2/releases)
 
-* Like Mod Loader, install ModEngine2 using install from file option
+* Like Elden Mod Loader, install ModEngine2 using install from file option
 
-* After installation, right click on mod name and select open file in explorer
+* After installation, right click on mod name and select open in file explorer
 
   ![image info](./guide_for_vortex_imgs/open_mod_in_explorer.png)
 
@@ -42,9 +42,9 @@ Seamless coop can be used solely for seperate save files. If combined with Vorte
 
 * Then you can delete the ModEngine-2.0.0-preview3-win64 folder since it's now empty
 
-* Download seamless coop mod [here](https://www.nexusmods.com/eldenring/mods/510?tab=files)
+* Download Seamless Co-op mod [here](https://www.nexusmods.com/eldenring/mods/510?tab=files)
 
-* In Vortex, right click on the former installed Elden Ring Mod Loader and open in file manager. Copy files from seamless coop mod zip to make the file tree look like this:(don't forget to enter a password in cooppassword.ini)
+* In Vortex, right click on the former installed Elden Mod Loader and open in file manager. Copy files from seamless coop mod zip to make the file tree look like this:(don't forget to enter a password in cooppassword.ini)
 
         file structure
         │  dinput8.dll
@@ -73,7 +73,7 @@ Seamless coop can be used solely for seperate save files. If combined with Vorte
 
   ![image info](./guide_for_vortex_imgs/set_primary.png)
 
-* Now you can install other mods thourh Vortex. Keep in mind that you may need to manually change the file structure of the mod to make it be deployed to ModEngine2's mod folder. And don't forget to Deploy Mods before launching the game.
+* Now you can install other mods through Vortex. Keep in mind that you may need to manually change the file structure of the mod to make it be deployed to ModEngine2's mod folder. And don't forget to Deploy Mods before launching the game.
 
 * For mod file conflicts, see this [wiki](https://wiki.nexusmods.com/index.php/Managing_your_Load_Order)
 
