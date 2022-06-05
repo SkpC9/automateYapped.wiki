@@ -1,4 +1,4 @@
-# A Guide For Vortex+ModEngine2+SeamlessCoop
+# A guide for using Vortex, Mod Engine 2 and Seamless Co-op together
 
 Some instructions copied from [this guide](https://www.nexusmods.com/eldenring/articles/94) by [MintedTea](https://www.nexusmods.com/eldenring/users/6027474) and [TheFairHairedBoy](https://www.nexusmods.com/eldenring/users/5419550)
 
