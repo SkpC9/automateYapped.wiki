@@ -2,7 +2,7 @@
 
 Some instructions copied from [this guide](https://www.nexusmods.com/eldenring/articles/94) by [MintedTea](https://www.nexusmods.com/eldenring/users/6027474) and [TheFairHairedBoy](https://www.nexusmods.com/eldenring/users/5419550)
 
-Seamless Co-op can be used solely for seperate save files. If combined with Vortex, users can easily switch between modded game and base game for online stuff. Vortex is also a powerful tool to manage mod file conflicts
+Seamless Co-op can be used for seperate save files. If combined with Vortex, users can easily switch between modded game and base game for online stuff. Vortex is also a powerful tool to manage mod file conflicts
 
 * Make sure that you have a clean install of Elden Ring. As in, absolutely NO MODS installed. Completely re-download the game if you have to. If you aren't willing to make sure of this, I am not responsible for this method not working.
 
